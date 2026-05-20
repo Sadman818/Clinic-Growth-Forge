@@ -10,13 +10,20 @@ servers:
 tags:
   - name: health
     description: Health operations
+  - name: leads
+    description: Lead management
+  - name: blog
+    description: Blog post management
+  - name: stats
+    description: Dashboard statistics
+  - name: webhooks
+    description: Webhook operations
 paths:
   /healthz:
     get:
       operationId: healthCheck
       tags: [health]
       summary: Health check
-      description: Returns server health status
       responses:
         "200":
           description: Healthy
@@ -24,6 +31,188 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+
+  /stats:
+    get:
+      operationId: getStats
+      tags: [stats]
+      summary: Get dashboard statistics
+      responses:
+        "200":
+          description: Stats
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Stats"
+
+  /leads:
+    get:
+      operationId: getLeads
+      tags: [leads]
+      summary: Get all leads
+      responses:
+        "200":
+          description: Leads list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/LeadsResponse"
+    post:
+      operationId: createLead
+      tags: [leads]
+      summary: Submit a new lead
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/LeadInput"
+      responses:
+        "201":
+          description: Created lead
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Lead"
+
+  /leads/{id}/read:
+    post:
+      operationId: markLeadRead
+      tags: [leads]
+      summary: Mark a lead as read
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Updated lead
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Lead"
+
+  /blog/posts:
+    get:
+      operationId: getBlogPosts
+      tags: [blog]
+      summary: Get published blog posts
+      responses:
+        "200":
+          description: Blog posts
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/BlogPostsResponse"
+    post:
+      operationId: createBlogPost
+      tags: [blog]
+      summary: Create a blog post
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/BlogPostInput"
+      responses:
+        "201":
+          description: Created post
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/BlogPost"
+
+  /blog/posts/all:
+    get:
+      operationId: getAllBlogPosts
+      tags: [blog]
+      summary: Get all blog posts including unpublished (admin)
+      responses:
+        "200":
+          description: All blog posts
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/BlogPostsResponse"
+
+  /blog/posts/{slug}:
+    get:
+      operationId: getBlogPost
+      tags: [blog]
+      summary: Get a blog post by slug
+      parameters:
+        - name: slug
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Blog post
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/BlogPost"
+
+  /blog/posts/{id}:
+    patch:
+      operationId: updateBlogPost
+      tags: [blog]
+      summary: Update a blog post
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/BlogPostUpdate"
+      responses:
+        "200":
+          description: Updated post
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/BlogPost"
+    delete:
+      operationId: deleteBlogPost
+      tags: [blog]
+      summary: Delete a blog post
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "204":
+          description: Deleted
+
+  /webhooks/test:
+    post:
+      operationId: testWebhook
+      tags: [webhooks]
+      summary: Test a webhook URL
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/WebhookTestInput"
+      responses:
+        "200":
+          description: Test result
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WebhookTestResult"
+
 components:
   schemas:
     HealthStatus:
@@ -34,3 +223,208 @@ components:
       required:
         - status
 
+    Stats:
+      type: object
+      properties:
+        totalLeads:
+          type: integer
+        unreadLeads:
+          type: integer
+        activeProjects:
+          type: integer
+      required:
+        - totalLeads
+        - unreadLeads
+        - activeProjects
+
+    Lead:
+      type: object
+      properties:
+        id:
+          type: integer
+        email:
+          type: string
+        fullName:
+          type: ["string", "null"]
+        clinicName:
+          type: ["string", "null"]
+        clinicUrl:
+          type: ["string", "null"]
+        service:
+          type: ["string", "null"]
+        message:
+          type: ["string", "null"]
+        source:
+          type: string
+        read:
+          type: boolean
+        createdAt:
+          type: string
+      required:
+        - id
+        - email
+        - source
+        - read
+        - createdAt
+
+    LeadInput:
+      type: object
+      properties:
+        email:
+          type: string
+        fullName:
+          type: string
+        clinicName:
+          type: string
+        clinicUrl:
+          type: string
+        service:
+          type: string
+        message:
+          type: string
+        source:
+          type: string
+      required:
+        - email
+
+    LeadsResponse:
+      type: object
+      properties:
+        leads:
+          type: array
+          items:
+            $ref: "#/components/schemas/Lead"
+        total:
+          type: integer
+        unread:
+          type: integer
+      required:
+        - leads
+        - total
+        - unread
+
+    BlogPost:
+      type: object
+      properties:
+        id:
+          type: integer
+        slug:
+          type: string
+        title:
+          type: string
+        excerpt:
+          type: string
+        content:
+          type: string
+        category:
+          type: string
+        tags:
+          type: string
+        author:
+          type: string
+        readTime:
+          type: string
+        published:
+          type: boolean
+        featured:
+          type: boolean
+        createdAt:
+          type: string
+        updatedAt:
+          type: string
+      required:
+        - id
+        - slug
+        - title
+        - excerpt
+        - content
+        - category
+        - tags
+        - author
+        - readTime
+        - published
+        - featured
+        - createdAt
+        - updatedAt
+
+    BlogPostInput:
+      type: object
+      properties:
+        slug:
+          type: string
+        title:
+          type: string
+        excerpt:
+          type: string
+        content:
+          type: string
+        category:
+          type: string
+        tags:
+          type: string
+        author:
+          type: string
+        readTime:
+          type: string
+        published:
+          type: boolean
+        featured:
+          type: boolean
+      required:
+        - slug
+        - title
+        - excerpt
+        - content
+        - category
+
+    BlogPostUpdate:
+      type: object
+      properties:
+        slug:
+          type: string
+        title:
+          type: string
+        excerpt:
+          type: string
+        content:
+          type: string
+        category:
+          type: string
+        tags:
+          type: string
+        author:
+          type: string
+        readTime:
+          type: string
+        published:
+          type: boolean
+        featured:
+          type: boolean
+
+    BlogPostsResponse:
+      type: object
+      properties:
+        posts:
+          type: array
+          items:
+            $ref: "#/components/schemas/BlogPost"
+      required:
+        - posts
+
+    WebhookTestInput:
+      type: object
+      properties:
+        url:
+          type: string
+      required:
+        - url
+
+    WebhookTestResult:
+      type: object
+      properties:
+        success:
+          type: boolean
+        status:
+          type: integer
+      required:
+        - success
