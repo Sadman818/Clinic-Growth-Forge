@@ -11,10 +11,12 @@ const mainLinks = [
 ];
 
 const moreLinks = [
-  { href: "/about", label: "About" },
+  { href: "/about", label: "About BlueWeb" },
   { href: "/faq", label: "FAQ" },
   { href: "/roi-calculator", label: "ROI Calculator" },
-  { href: "/case-study/femmederma", label: "Case Study" },
+  { href: "/package-recommender", label: "Package Recommender™" },
+  { href: "/diagnostic", label: "Diagnostic Quiz™" },
+  { href: "/case-study/femmederma", label: "FemmeDerma Case Study" },
 ];
 
 export function Navbar() {
@@ -47,13 +49,12 @@ export function Navbar() {
     <nav className="fixed top-0 w-full z-50 bg-[#070A13]/90 backdrop-blur-md border-b border-white/8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 h-[68px] flex items-center justify-between">
 
-        {/* Logo */}
         <Link href="/" className="flex items-center gap-2.5 shrink-0">
           <img src="/blueweb-logo.png" alt="BlueWeb" className="h-7 w-auto" data-testid="img-logo-navbar" />
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center gap-6">
+        <div className="hidden md:flex items-center gap-5">
           <div className="flex items-center gap-5 text-sm font-medium">
             {mainLinks.map((link) => (
               <Link
@@ -83,7 +84,7 @@ export function Navbar() {
                 />
               </button>
               {moreOpen && (
-                <div className="absolute top-full right-0 mt-3 w-48 bg-[#0D1322] border border-white/10 rounded-xl overflow-hidden shadow-[0_16px_40px_rgba(0,0,0,0.5)] py-1">
+                <div className="absolute top-full right-0 mt-3 w-56 bg-[#0D1322] border border-white/10 rounded-xl overflow-hidden shadow-[0_16px_40px_rgba(0,0,0,0.5)] py-1">
                   {moreLinks.map((link) => (
                     <Link
                       key={link.href}
@@ -105,8 +106,7 @@ export function Navbar() {
             className="bg-[#1F75FF] hover:bg-[#1a63d9] text-[#F7F5DE] px-5 py-2.5 rounded-[14px] text-sm font-semibold transition-all hover:scale-105 hover:shadow-[0_0_20px_rgba(31,117,255,0.5)] flex items-center gap-1.5 shrink-0"
             data-testid="link-nav-cta"
           >
-            Book a Strategy Call
-            <span>→</span>
+            Book a Strategy Call →
           </Link>
         </div>
 
@@ -121,10 +121,10 @@ export function Navbar() {
         </button>
       </div>
 
-      {/* Mobile Nav — full drawer */}
+      {/* Mobile Nav */}
       {isOpen && (
-        <div className="md:hidden bg-[#0D1322] border-b border-white/8 absolute top-[68px] left-0 w-full shadow-[0_16px_40px_rgba(0,0,0,0.4)]">
-          <div className="px-4 py-4 space-y-1">
+        <div className="md:hidden bg-[#0D1322] border-b border-white/8 absolute top-[68px] left-0 w-full shadow-[0_16px_40px_rgba(0,0,0,0.4)] max-h-[calc(100vh-68px)] overflow-y-auto">
+          <div className="px-4 py-3 space-y-1">
             {[...mainLinks, ...moreLinks].map((link) => (
               <Link
                 key={link.href}

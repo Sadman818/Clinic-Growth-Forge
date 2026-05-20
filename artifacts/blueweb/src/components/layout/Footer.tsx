@@ -11,15 +11,15 @@ export function Footer() {
     { href: "/contact", label: "Contact" },
     { href: "/about", label: "About" },
     { href: "/faq", label: "FAQ" },
-    { href: "/roi-calculator", label: "ROI Calculator" },
   ];
 
   const resourceLinks = [
+    { href: "/package-recommender", label: "Package Recommender™" },
+    { href: "/diagnostic", label: "Diagnostic Quiz™" },
+    { href: "/roi-calculator", label: "ROI Calculator" },
     { href: "/case-study/femmederma", label: "FemmeDerma Case Study" },
     { href: "/blog/ai-automation-agencies-transforming-clinics", label: "AI Automation for Clinics" },
-    { href: "/blog/hidden-appointment-leaks-clinic-revenue", label: "Appointment Revenue Leaks" },
     { href: "/blog/local-seo-medical-clinics-2025-guide", label: "Local SEO Guide 2025" },
-    { href: "/roi-calculator", label: "Opportunity Calculator" },
   ];
 
   return (

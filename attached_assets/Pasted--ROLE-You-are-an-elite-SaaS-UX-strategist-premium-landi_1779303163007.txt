@@ -1,0 +1,435 @@
+# ROLE
+
+You are an elite SaaS UX strategist, premium landing page architect, and conversion-focused infrastructure product designer.
+
+Your task is to UPDATE and EXPAND the existing BlueWeb ROI page into a HIGH-END premium clinic infrastructure intelligence platform with:
+
+* ROI calculator
+* opportunity analysis
+* infrastructure scoring
+* lead capture system
+* lead magnet funnel
+* audit system
+* premium dashboard UX
+
+IMPORTANT:
+This is NOT:
+
+* a generic calculator tool
+* a cheap marketing landing page
+* a freelancer lead form
+* a template SaaS page
+
+The experience must feel:
+
+* enterprise-grade
+* premium SaaS
+* futuristic
+* operational
+* intelligent
+* cinematic
+* infrastructure-focused
+
+Inspired by:
+
+* Stripe
+* Linear
+* Vercel
+* Ramp
+* Apple
+* modern SaaS intelligence dashboards
+
+━━━━━━━━━━━━━━━━━━━━
+BRAND POSITIONING
+━━━━━━━━━━━━━━━━━━━━
+
+Company:
+BlueWeb
+
+Positioning:
+
+# “Premium Appointment Growth Infrastructure for Modern Clinics.”
+
+BlueWeb helps clinics improve:
+
+* booking systems
+* patient experience
+* operational workflows
+* inquiry handling
+* conversion infrastructure
+* digital trust
+* appointment operations
+
+━━━━━━━━━━━━━━━━━━━━
+MAIN OBJECTIVE
+━━━━━━━━━━━━━━━━━━━━
+
+The ROI page should:
+
+* diagnose opportunity leakage
+* educate clinic owners
+* create urgency intelligently
+* capture leads
+* position BlueWeb as infrastructure experts
+* convert visitors into audit calls
+
+━━━━━━━━━━━━━━━━━━━━
+CORE UX DIRECTION
+━━━━━━━━━━━━━━━━━━━━
+
+The page should feel like:
+
+# a premium clinic infrastructure intelligence platform.
+
+NOT:
+a normal calculator.
+
+Use:
+
+* glassmorphism
+* dashboard cards
+* animated metrics
+* premium charts
+* dark mode
+* cinematic lighting
+* subtle motion
+* modern SaaS spacing
+* enterprise-level visuals
+
+━━━━━━━━━━━━━━━━━━━━
+PAGE STRUCTURE
+━━━━━━━━━━━━━━━━━━━━
+
+# SECTION 1 — HERO
+
+Large cinematic hero section.
+
+LEFT SIDE:
+
+* headline
+* subheadline
+* CTA buttons
+
+RIGHT SIDE:
+
+* animated dashboard
+* opportunity charts
+* live metrics
+* infrastructure score visuals
+
+Headline:
+
+# “See Where Your Clinic May Be Losing Appointment Opportunities.”
+
+Subheadline:
+
+“Analyze booking friction, operational inefficiencies, mobile conversion gaps, and patient experience systems through BlueWeb’s infrastructure intelligence platform.”
+
+CTA Buttons:
+
+* Calculate Infrastructure ROI
+* Get Free Audit
+
+Background:
+
+* animated gradient
+* subtle grid
+* blue glow effects
+* premium dark-mode atmosphere
+
+━━━━━━━━━━━━━━━━━━━━
+SECTION 2 — THE HIDDEN PROBLEM
+━━━━━━━━━━━━━━━━━━━━
+
+Create premium cards explaining:
+
+Most clinics already get:
+
+* visitors
+* inquiries
+* interest
+
+But lose opportunities because:
+
+* weak mobile UX
+* slow booking systems
+* no automation
+* poor follow-up
+* weak trust architecture
+* disconnected systems
+
+Add:
+
+* animated stat cards
+* friction visuals
+* booking flow illustrations
+
+━━━━━━━━━━━━━━━━━━━━
+SECTION 3 — ROI CALCULATOR
+━━━━━━━━━━━━━━━━━━━━
+
+This should be:
+
+# the centerpiece.
+
+Layout:
+LEFT = inputs
+RIGHT = live dashboard
+
+━━━━━━━━ INPUTS ━━━━━━━━
+
+Create premium input cards for:
+
+* Monthly Website Visitors
+* Monthly Leads
+* Missed Leads
+* Conversion Rate
+* Average Customer Value
+* Customer Lifetime Value
+* Avg Appointment Value
+* Staff Hours Spent Weekly
+* Hourly Staff Cost
+* Avg Response Delay
+
+━━━━━━━━ SYSTEM CHECKBOXES ━━━━━━━━
+
+Checkboxes:
+
+* No CRM
+* No Automation
+* Weak Mobile UX
+* Slow Booking Process
+* No Follow-Up System
+* Weak SEO Structure
+* Weak Trust Signals
+* Slow Response Time
+
+━━━━━━━━ LIVE OUTPUTS ━━━━━━━━
+
+Create animated dashboard cards showing:
+
+* Estimated Opportunity Leakage
+* Lead Value
+* Estimated LTV
+* Potential Conversion Opportunity
+* Estimated Labor Savings
+* Booking Friction Score
+* Trust Score
+* Infrastructure Score
+* Suggested BlueWeb Package
+
+Use:
+
+* count-up animations
+* glowing metrics
+* animated graphs
+* premium charts
+* smooth transitions
+
+━━━━━━━━━━━━━━━━━━━━
+SECTION 4 — INFRASTRUCTURE RECOMMENDATIONS
+━━━━━━━━━━━━━━━━━━━━
+
+Based on calculator results, generate:
+
+# Recommended Infrastructure Systems
+
+Examples:
+
+* Booking Infrastructure™
+* CRM Infrastructure™
+* AI Inquiry Assistant™
+* Trust Architecture™
+* Workflow Automation™
+* Follow-Up Infrastructure™
+
+Each recommendation should explain:
+WHY it matters operationally.
+
+━━━━━━━━━━━━━━━━━━━━
+SECTION 5 — MINI CLINIC INFRASTRUCTURE AUDIT™
+(LEAD MAGNET)
+━━━━━━━━━━━━━━━━━━━━
+
+This is the MAIN lead capture section.
+
+IMPORTANT:
+This should feel HIGH-END.
+
+NOT:
+a cheap form.
+
+━━━━━━━━ HEADLINE ━━━━━━━━
+
+# “Unlock Your Free Mini Clinic Infrastructure Audit™”
+
+Subheadline:
+
+“Get a strategic review of your clinic’s booking flow, mobile experience, trust architecture, and operational infrastructure.”
+
+━━━━━━━━ WHAT THEY GET ━━━━━━━━
+
+Create premium feature cards for:
+
+* Booking Flow Analysis
+* Mobile UX Review
+* Trust Architecture Review
+* Conversion Friction Analysis
+* Infrastructure Score
+* Operational Recommendations
+* Opportunity Leakage Snapshot
+
+━━━━━━━━ LEAD CAPTURE FORM ━━━━━━━━
+
+Create a PREMIUM multi-step lead capture form.
+
+STEP 1:
+Basic Info
+
+* Full Name
+* Clinic Name
+* Email
+* Phone / WhatsApp
+
+STEP 2:
+Business Info
+
+* Clinic Website
+* Industry Type
+* Monthly Leads
+* Biggest Operational Problem
+
+STEP 3:
+Infrastructure Questions
+
+* Current Booking System
+* Current CRM
+* Biggest Frustration
+* Automation Usage
+* Follow-Up Process
+
+━━━━━━━━ CTA BUTTON ━━━━━━━━
+
+NOT:
+“Submit”
+
+Use:
+
+* Generate My Audit
+* Unlock Infrastructure Review
+* Get My Opportunity Analysis
+
+━━━━━━━━━━━━━━━━━━━━
+SECTION 6 — SAMPLE AUDIT PREVIEW
+━━━━━━━━━━━━━━━━━━━━
+
+Show a sample:
+Mini Clinic Infrastructure Audit™ dashboard.
+
+Include:
+
+* opportunity score
+* trust score
+* booking friction score
+* recommendations
+* operational insights
+
+This increases:
+lead conversion massively.
+
+━━━━━━━━━━━━━━━━━━━━
+SECTION 7 — WHY MODERN CLINICS NEED INFRASTRUCTURE
+━━━━━━━━━━━━━━━━━━━━
+
+Explain:
+modern clinics need:
+
+* systems
+* operational visibility
+* booking optimization
+* automation
+* patient experience systems
+
+NOT:
+just websites.
+
+This section should feel:
+visionary and strategic.
+
+━━━━━━━━━━━━━━━━━━━━
+SECTION 8 — FINAL CTA
+━━━━━━━━━━━━━━━━━━━━
+
+Large cinematic CTA.
+
+Headline:
+
+# “Modernize The Infrastructure Behind Your Patient Experience.”
+
+Buttons:
+
+* Book Infrastructure Audit
+* Request ROI Strategy Call
+
+Background:
+
+* premium lighting
+* dark gradients
+* dashboard glow effects
+
+━━━━━━━━━━━━━━━━━━━━
+DESIGN REQUIREMENTS
+━━━━━━━━━━━━━━━━━━━━
+
+The page MUST:
+
+* feel human-designed
+* avoid AI-generated feel
+* avoid generic layouts
+* avoid template SaaS sections
+
+The experience should feel:
+
+* enterprise-level
+* cinematic
+* strategic
+* premium
+* operationally intelligent
+
+━━━━━━━━━━━━━━━━━━━━
+TECH REQUIREMENTS
+━━━━━━━━━━━━━━━━━━━━
+
+Use:
+
+* React / Next.js
+* TailwindCSS
+* Framer Motion
+* Recharts
+* smooth animations
+* premium transitions
+* responsive design
+* reusable component architecture
+
+Add:
+
+* loading animations
+* dashboard transitions
+* micro-interactions
+* hover depth
+* glowing chart motion
+
+━━━━━━━━━━━━━━━━━━━━
+IMPORTANT FINAL RULE
+━━━━━━━━━━━━━━━━━━━━
+
+The final experience should feel like:
+
+# “A premium clinic infrastructure intelligence platform.”
+
+NOT:
+
+* a normal ROI calculator
+* a cheap lead generation page
+* a freelancer marketing funnel
+* a generic agency website.

@@ -5,6 +5,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { Chatbot } from "@/components/Chatbot";
 import Home from "@/pages/Home";
 import Services from "@/pages/Services";
 import Process from "@/pages/Process";
@@ -17,6 +18,8 @@ import About from "@/pages/About";
 import FAQ from "@/pages/FAQ";
 import ROICalculator from "@/pages/ROICalculator";
 import CaseStudy from "@/pages/CaseStudy";
+import PackageRecommender from "@/pages/PackageRecommender";
+import Diagnostic from "@/pages/Diagnostic";
 import { AdminLayout } from "@/admin/AdminLayout";
 import AdminDashboard from "@/admin/pages/AdminDashboard";
 import AdminPricing from "@/admin/pages/AdminPricing";
@@ -33,6 +36,7 @@ function Layout({ children }: { children: React.ReactNode }) {
       <Navbar />
       <main>{children}</main>
       <Footer />
+      <Chatbot />
     </div>
   );
 }
@@ -60,6 +64,8 @@ function Router() {
       <Route path="/faq" component={() => <Layout><FAQ /></Layout>} />
       <Route path="/roi-calculator" component={() => <Layout><ROICalculator /></Layout>} />
       <Route path="/case-study/femmederma" component={() => <Layout><CaseStudy /></Layout>} />
+      <Route path="/package-recommender" component={() => <Layout><PackageRecommender /></Layout>} />
+      <Route path="/diagnostic" component={() => <Layout><Diagnostic /></Layout>} />
 
       <Route path="/admin" component={() => <AdminRoute component={AdminDashboard} />} />
       <Route path="/admin/leads" component={() => <AdminRoute component={AdminLeads} />} />

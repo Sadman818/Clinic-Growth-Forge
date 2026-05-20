@@ -18,6 +18,9 @@ import {
   Clock,
 } from "lucide-react";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
+import { BookingFlowDemo } from "@/components/BookingFlowDemo";
+import { BeforeAfterSlider } from "@/components/BeforeAfterSlider";
+import { VSLSection } from "@/components/VSLSection";
 
 /* ─── Hero Mockup ─────────────────────────────────────── */
 function HeroCard() {
@@ -665,6 +668,15 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* ── VSL SECTION ─────────────────────────────── */}
+      <VSLSection />
+
+      {/* ── BOOKING FLOW DEMO ────────────────────────── */}
+      <BookingFlowDemo />
+
+      {/* ── BEFORE / AFTER SLIDER ────────────────────── */}
+      <BeforeAfterSlider />
 
       {/* ── FINAL CTA ───────────────────────────────── */}
       <section className="relative bg-[#070A13] py-28 px-6 overflow-hidden">
