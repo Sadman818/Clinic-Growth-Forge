@@ -9,34 +9,38 @@ export function Footer() {
     { href: "/pricing", label: "Pricing" },
     { href: "/blog", label: "Blog" },
     { href: "/contact", label: "Contact" },
+    { href: "/about", label: "About" },
+    { href: "/faq", label: "FAQ" },
+    { href: "/roi-calculator", label: "ROI Calculator" },
   ];
 
-  const blogLinks = [
+  const resourceLinks = [
+    { href: "/case-study/femmederma", label: "FemmeDerma Case Study" },
     { href: "/blog/ai-automation-agencies-transforming-clinics", label: "AI Automation for Clinics" },
-    { href: "/blog/blueweb-agency-premium-digital-infrastructure", label: "About BlueWeb Agency" },
-    { href: "/blog/local-seo-medical-clinics-2025-guide", label: "Local SEO Guide 2025" },
     { href: "/blog/hidden-appointment-leaks-clinic-revenue", label: "Appointment Revenue Leaks" },
+    { href: "/blog/local-seo-medical-clinics-2025-guide", label: "Local SEO Guide 2025" },
+    { href: "/roi-calculator", label: "Opportunity Calculator" },
   ];
 
   return (
     <footer className="border-t border-white/8 bg-[#070A13]">
-      <div className="max-w-7xl mx-auto px-6 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-10 md:gap-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-14">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-6">
 
-          {/* Brand */}
-          <div className="md:col-span-1 space-y-4">
+          {/* Brand — full width on mobile */}
+          <div className="col-span-2 md:col-span-1 space-y-4">
             <Link href="/">
               <img src="/blueweb-logo.png" alt="BlueWeb Agency" className="h-7 w-auto" data-testid="img-logo-footer" />
             </Link>
-            <p className="text-sm text-[#F7F5DE]/50 leading-relaxed max-w-xs">
-              Premium Appointment Growth Infrastructure for Modern Clinics. AI automation agency built for clinic growth.
+            <p className="text-sm text-[#F7F5DE]/45 leading-relaxed max-w-xs">
+              Premium Appointment Growth Infrastructure for Modern Clinics.
             </p>
             <div className="flex items-center gap-3 pt-1">
               <a
                 href="https://instagram.com/iamsadmaan"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-9 h-9 rounded-lg border border-white/10 flex items-center justify-center text-[#F7F5DE]/50 hover:text-[#F7F5DE] hover:border-[#1F75FF]/50 hover:bg-[#1F75FF]/10 transition-all"
+                className="w-9 h-9 rounded-lg border border-white/10 flex items-center justify-center text-[#F7F5DE]/45 hover:text-[#F7F5DE] hover:border-[#1F75FF]/40 hover:bg-[#1F75FF]/8 transition-all"
                 data-testid="link-footer-instagram"
               >
                 <SiInstagram size={15} />
@@ -45,7 +49,7 @@ export function Footer() {
                 href="https://wa.me/8801813355909"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-9 h-9 rounded-lg border border-white/10 flex items-center justify-center text-[#F7F5DE]/50 hover:text-[#F7F5DE] hover:border-[#1F75FF]/50 hover:bg-[#1F75FF]/10 transition-all"
+                className="w-9 h-9 rounded-lg border border-white/10 flex items-center justify-center text-[#F7F5DE]/45 hover:text-[#F7F5DE] hover:border-[#1F75FF]/40 hover:bg-[#1F75FF]/8 transition-all"
                 data-testid="link-footer-whatsapp"
               >
                 <SiWhatsapp size={15} />
@@ -54,15 +58,15 @@ export function Footer() {
           </div>
 
           {/* Navigation */}
-          <div className="space-y-4">
-            <p className="text-xs font-semibold tracking-widest text-[#F7F5DE]/30 uppercase">Navigation</p>
-            <nav className="flex flex-col gap-2.5">
+          <div className="space-y-3">
+            <p className="text-[10px] font-bold tracking-widest text-[#F7F5DE]/25 uppercase">Navigation</p>
+            <nav className="flex flex-col gap-2">
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="text-sm text-[#F7F5DE]/55 hover:text-[#F7F5DE] transition-colors w-fit"
-                  data-testid={`link-footer-${link.label.toLowerCase()}`}
+                  className="text-sm text-[#F7F5DE]/50 hover:text-[#F7F5DE] transition-colors w-fit"
+                  data-testid={`link-footer-${link.label.toLowerCase().replace(/\s/g, "-")}`}
                 >
                   {link.label}
                 </Link>
@@ -70,15 +74,15 @@ export function Footer() {
             </nav>
           </div>
 
-          {/* Blog */}
-          <div className="space-y-4">
-            <p className="text-xs font-semibold tracking-widest text-[#F7F5DE]/30 uppercase">Popular Articles</p>
-            <nav className="flex flex-col gap-2.5">
-              {blogLinks.map((link) => (
+          {/* Resources */}
+          <div className="space-y-3">
+            <p className="text-[10px] font-bold tracking-widest text-[#F7F5DE]/25 uppercase">Resources</p>
+            <nav className="flex flex-col gap-2">
+              {resourceLinks.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="text-sm text-[#F7F5DE]/55 hover:text-[#F7F5DE] transition-colors leading-snug"
+                  className="text-sm text-[#F7F5DE]/50 hover:text-[#F7F5DE] transition-colors leading-snug"
                 >
                   {link.label}
                 </Link>
@@ -87,39 +91,45 @@ export function Footer() {
           </div>
 
           {/* Contact & CTA */}
-          <div className="space-y-4">
-            <p className="text-xs font-semibold tracking-widest text-[#F7F5DE]/30 uppercase">Get in Touch</p>
-            <div className="space-y-3">
+          <div className="space-y-3">
+            <p className="text-[10px] font-bold tracking-widest text-[#F7F5DE]/25 uppercase">Get in Touch</p>
+            <div className="space-y-2.5">
               <a
                 href="https://instagram.com/iamsadmaan"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-3 text-sm text-[#F7F5DE]/55 hover:text-[#F7F5DE] transition-colors group"
+                className="flex items-center gap-2.5 text-sm text-[#F7F5DE]/50 hover:text-[#F7F5DE] transition-colors group"
               >
-                <SiInstagram size={14} className="text-[#F7F5DE]/30 group-hover:text-[#1F75FF] transition-colors" />
+                <SiInstagram size={13} className="text-[#F7F5DE]/25 group-hover:text-[#1F75FF] transition-colors" />
                 @iamsadmaan
               </a>
               <a
                 href="https://wa.me/8801813355909"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-3 text-sm text-[#F7F5DE]/55 hover:text-[#F7F5DE] transition-colors group"
+                className="flex items-center gap-2.5 text-sm text-[#F7F5DE]/50 hover:text-[#F7F5DE] transition-colors group"
               >
-                <SiWhatsapp size={14} className="text-[#F7F5DE]/30 group-hover:text-[#1F75FF] transition-colors" />
+                <SiWhatsapp size={13} className="text-[#F7F5DE]/25 group-hover:text-[#1F75FF] transition-colors" />
                 +880 181 335 5909
               </a>
             </div>
 
-            <div className="pt-2 space-y-2">
+            <div className="pt-1 space-y-2">
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-1.5 bg-[#1F75FF] hover:bg-[#1a63d9] text-[#F7F5DE] text-sm font-semibold px-4 py-2.5 rounded-[14px] transition-all hover:shadow-[0_0_20px_rgba(31,117,255,0.4)] w-full justify-center"
+                className="flex items-center gap-1.5 bg-[#1F75FF] hover:bg-[#1a63d9] text-[#F7F5DE] text-sm font-semibold px-4 py-3 rounded-[14px] transition-all hover:shadow-[0_0_20px_rgba(31,117,255,0.4)] w-full justify-center"
               >
                 Book a Free Audit →
               </Link>
               <Link
+                href="/roi-calculator"
+                className="flex items-center gap-1.5 border border-white/8 hover:border-white/16 text-[#F7F5DE]/45 hover:text-[#F7F5DE] text-sm font-medium px-4 py-2.5 rounded-[14px] transition-all w-full justify-center"
+              >
+                ROI Calculator
+              </Link>
+              <Link
                 href="/admin"
-                className="inline-flex items-center justify-center gap-1.5 text-[#F7F5DE]/20 hover:text-[#F7F5DE]/40 text-xs py-1.5 transition-colors w-full"
+                className="flex items-center justify-center gap-1.5 text-[#F7F5DE]/15 hover:text-[#F7F5DE]/35 text-xs py-1.5 transition-colors w-full"
               >
                 Admin →
               </Link>
@@ -127,12 +137,14 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-14 pt-8 border-t border-white/6 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-[#F7F5DE]/25">
+        <div className="mt-12 pt-7 border-t border-white/6 flex flex-col md:flex-row items-center justify-between gap-4">
+          <p className="text-xs text-[#F7F5DE]/20">
             © 2025 BlueWeb Agency. All rights reserved.
           </p>
-          <div className="flex items-center gap-6 text-xs text-[#F7F5DE]/25">
-            <span>Premium Appointment Growth Infrastructure</span>
+          <div className="flex items-center gap-5 text-xs text-[#F7F5DE]/20">
+            <Link href="/faq" className="hover:text-[#F7F5DE]/40 transition-colors">FAQ</Link>
+            <Link href="/roi-calculator" className="hover:text-[#F7F5DE]/40 transition-colors">ROI Calculator</Link>
+            <Link href="/case-study/femmederma" className="hover:text-[#F7F5DE]/40 transition-colors">Case Study</Link>
             <Link href="/sitemap.xml" className="hover:text-[#F7F5DE]/40 transition-colors">Sitemap</Link>
           </div>
         </div>

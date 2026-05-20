@@ -219,7 +219,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-6 w-full py-24">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             {/* Left */}
-            <div ref={heroRef} className="text-center">
+            <div ref={heroRef} className="text-center lg:text-left">
               {/* Eyebrow badge */}
               <motion.div
                 initial={{ opacity: 0, y: 16 }}
@@ -250,7 +250,7 @@ export default function Home() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={heroInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.6, delay: 0.18, ease: [0.25, 0.1, 0.25, 1] }}
-                className="text-[#F7F5DE]/60 text-lg leading-relaxed mb-10 max-w-lg mx-auto"
+                className="text-[#F7F5DE]/60 text-lg leading-relaxed mb-10 max-w-lg mx-auto lg:mx-0"
               >
                 BlueWeb builds the digital infrastructure modern clinics use to convert patient interest into booked appointments — systematically, quietly, and at scale.
               </motion.p>
@@ -259,7 +259,7 @@ export default function Home() {
                 initial={{ opacity: 0, y: 16 }}
                 animate={heroInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.55, delay: 0.28, ease: [0.25, 0.1, 0.25, 1] }}
-                className="flex flex-col sm:flex-row gap-3 mb-12 sm:justify-center"
+                className="flex flex-col sm:flex-row gap-3 mb-12 sm:justify-center lg:justify-start"
               >
                 <Link
                   href="/contact"

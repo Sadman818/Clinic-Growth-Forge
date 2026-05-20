@@ -13,6 +13,10 @@ import Contact from "@/pages/Contact";
 import Pricing from "@/pages/Pricing";
 import Blog from "@/pages/Blog";
 import BlogPost from "@/pages/BlogPost";
+import About from "@/pages/About";
+import FAQ from "@/pages/FAQ";
+import ROICalculator from "@/pages/ROICalculator";
+import CaseStudy from "@/pages/CaseStudy";
 import { AdminLayout } from "@/admin/AdminLayout";
 import AdminDashboard from "@/admin/pages/AdminDashboard";
 import AdminPricing from "@/admin/pages/AdminPricing";
@@ -44,8 +48,8 @@ function AdminRoute({ component: Component }: { component: React.ComponentType }
 function Router() {
   return (
     <Switch>
-      {/* Public site */}
       <Route path="/" component={() => <Layout><Home /></Layout>} />
+      <Route path="/about" component={() => <Layout><About /></Layout>} />
       <Route path="/services" component={() => <Layout><Services /></Layout>} />
       <Route path="/pricing" component={() => <Layout><Pricing /></Layout>} />
       <Route path="/process" component={() => <Layout><Process /></Layout>} />
@@ -53,8 +57,10 @@ function Router() {
       <Route path="/contact" component={() => <Layout><Contact /></Layout>} />
       <Route path="/blog" component={() => <Layout><Blog /></Layout>} />
       <Route path="/blog/:slug" component={() => <Layout><BlogPost /></Layout>} />
+      <Route path="/faq" component={() => <Layout><FAQ /></Layout>} />
+      <Route path="/roi-calculator" component={() => <Layout><ROICalculator /></Layout>} />
+      <Route path="/case-study/femmederma" component={() => <Layout><CaseStudy /></Layout>} />
 
-      {/* Admin panel */}
       <Route path="/admin" component={() => <AdminRoute component={AdminDashboard} />} />
       <Route path="/admin/leads" component={() => <AdminRoute component={AdminLeads} />} />
       <Route path="/admin/pricing" component={() => <AdminRoute component={AdminPricing} />} />
