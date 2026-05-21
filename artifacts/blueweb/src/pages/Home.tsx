@@ -242,7 +242,7 @@ export default function Home() {
                 initial={{ opacity: 0, y: 28 }}
                 animate={heroInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.65, delay: 0.08, ease: [0.25, 0.1, 0.25, 1] }}
-                className="font-display text-5xl md:text-6xl lg:text-[68px] font-bold text-[#F7F5DE] leading-[1.06] tracking-tight mb-6"
+                className="font-display text-[2.6rem] sm:text-5xl md:text-6xl lg:text-[68px] font-bold text-[#F7F5DE] leading-[1.08] tracking-tight mb-6"
               >
                 Your Clinic Is Losing{" "}
                 <span className="text-[#1F75FF]">Appointments</span>{" "}
@@ -357,9 +357,9 @@ export default function Home() {
       {/* ── PROBLEMS ────────────────────────────────── */}
       <section className="bg-[#0D1322] py-28 px-6 border-y border-white/6">
         <div className="max-w-7xl mx-auto">
-          <AnimatedSection className="mb-16 text-center">
+          <AnimatedSection className="mb-12 sm:mb-16 text-center">
             <p className="text-xs font-semibold tracking-widest text-[#1F75FF] uppercase mb-4">The Real Cost of an Outdated Digital System</p>
-            <h2 className="font-display text-4xl md:text-5xl font-bold text-[#F7F5DE] tracking-tight leading-tight mb-4">
+            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-[#F7F5DE] tracking-tight leading-tight mb-4">
               Most Clinics Are Leaking Revenue Through Infrastructure Gaps They Can't See.
             </h2>
             <p className="text-[#F7F5DE]/50 text-sm max-w-sm leading-relaxed mx-auto">
@@ -453,12 +453,12 @@ export default function Home() {
       </section>
 
       {/* ── SOLUTION ────────────────────────────────── */}
-      <section className="bg-[#070A13] py-28 px-6">
+      <section className="bg-[#070A13] py-20 sm:py-28 px-6">
         <div className="max-w-7xl mx-auto">
-          <AnimatedSection className="mb-16 text-center">
+          <AnimatedSection className="mb-12 sm:mb-16 text-center">
             <p className="text-xs font-semibold tracking-widest text-[#1F75FF] uppercase mb-4">The BlueWeb Approach</p>
-            <h2 className="font-display text-4xl md:text-5xl font-bold text-[#F7F5DE] tracking-tight leading-tight mb-4">
-              We Don't Build Websites.<br />We Build Appointment Growth Infrastructure.
+            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-[#F7F5DE] tracking-tight leading-tight mb-4">
+              We Don't Build Websites.<br className="hidden sm:block" /> We Build Appointment Growth Infrastructure.
             </h2>
             <p className="text-[#F7F5DE]/50 text-sm max-w-sm leading-relaxed mx-auto">
               Everything we do is engineered to turn patient interest into confirmed, managed appointments.
@@ -524,9 +524,9 @@ export default function Home() {
           <AnimatedSection className="text-center mb-10">
             <div className="inline-flex items-center gap-2 bg-[#1F75FF]/10 border border-[#1F75FF]/25 rounded-full px-4 py-1.5 mb-6">
               <BookOpen size={12} className="text-[#1F75FF]" />
-              <span className="text-xs font-semibold text-[#1F75FF] tracking-wide">Free Lead Magnet</span>
+              <span className="text-xs font-semibold text-[#1F75FF] tracking-wide">Free Infrastructure Audit™</span>
             </div>
-            <h2 className="font-display text-4xl md:text-5xl font-bold text-[#F7F5DE] mb-4 tracking-tight leading-tight">
+            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-[#F7F5DE] mb-4 tracking-tight leading-tight">
               Get Your Free Clinic Digital Audit Checklist
             </h2>
             <p className="text-[#F7F5DE]/55 text-base leading-relaxed max-w-xl mx-auto">
@@ -585,11 +585,11 @@ export default function Home() {
       </section>
 
       {/* ── PRICING PREVIEW ─────────────────────────── */}
-      <section className="bg-[#070A13] py-28 px-6">
+      <section className="bg-[#070A13] py-20 sm:py-28 px-6">
         <div className="max-w-7xl mx-auto">
-          <AnimatedSection className="text-center mb-16">
+          <AnimatedSection className="text-center mb-12 sm:mb-16">
             <p className="text-xs font-semibold tracking-widest text-[#1F75FF] uppercase mb-4">Infrastructure Investment</p>
-            <h2 className="font-display text-4xl md:text-5xl font-bold text-[#F7F5DE] mb-4 tracking-tight">
+            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-[#F7F5DE] mb-4 tracking-tight">
               Designed for Clinics at<br />Different Stages of Growth.
             </h2>
             <p className="text-[#F7F5DE]/50 max-w-md mx-auto text-base leading-relaxed">
@@ -634,11 +634,11 @@ export default function Home() {
       </section>
 
       {/* ── FAQ ─────────────────────────────────────── */}
-      <section className="bg-[#0D1322] py-24 px-6 border-t border-white/6">
+      <section className="bg-[#0D1322] py-20 sm:py-24 px-6 border-t border-white/6">
         <div className="max-w-3xl mx-auto">
-          <AnimatedSection className="text-center mb-14">
+          <AnimatedSection className="text-center mb-10 sm:mb-14">
             <p className="text-xs font-semibold tracking-widest text-[#1F75FF] uppercase mb-4">Common Questions</p>
-            <h2 className="font-display text-4xl font-bold text-[#F7F5DE] tracking-tight">
+            <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#F7F5DE] tracking-tight">
               Frequently Asked
             </h2>
           </AnimatedSection>
@@ -679,16 +679,16 @@ export default function Home() {
       <BeforeAfterSlider />
 
       {/* ── FINAL CTA ───────────────────────────────── */}
-      <section className="relative bg-[#070A13] py-28 px-6 overflow-hidden">
+      <section className="relative bg-[#070A13] py-20 sm:py-28 px-6 overflow-hidden">
         <div className="absolute inset-0 pointer-events-none" style={{
           background: "radial-gradient(ellipse 50% 70% at 50% 50%, rgba(31,117,255,0.1) 0%, transparent 70%)",
         }} />
         <AnimatedSection className="relative max-w-2xl mx-auto text-center">
           <p className="text-xs font-semibold tracking-widest text-[#1F75FF] uppercase mb-5">Start Today</p>
-          <h2 className="font-display text-4xl md:text-5xl font-bold text-[#F7F5DE] mb-5 tracking-tight leading-tight">
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-[#F7F5DE] mb-5 tracking-tight leading-tight">
             Your Next Patient Is Searching Right Now.
           </h2>
-          <p className="text-[#F7F5DE]/55 mb-10 text-base leading-relaxed">
+          <p className="text-[#F7F5DE]/55 mb-8 sm:mb-10 text-base leading-relaxed">
             Book a free 30-minute infrastructure audit. We'll tell you exactly what's leaking and what to fix.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">

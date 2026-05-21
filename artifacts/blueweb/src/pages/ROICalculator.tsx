@@ -437,7 +437,7 @@ export default function ROICalculator() {
       <section id="audit" className="py-24 px-6 bg-[#070A13]">
         <div className="max-w-5xl mx-auto">
           <AnimatedSection className="text-center mb-14">
-            <p className="text-xs font-semibold tracking-widest text-[#1F75FF] uppercase mb-4">Lead Magnet</p>
+            <p className="text-xs font-semibold tracking-widest text-[#1F75FF] uppercase mb-4">Free Audit</p>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#F7F5DE] tracking-tight mb-4">
               Unlock Your Free Mini Clinic Infrastructure Audit™
             </h2>

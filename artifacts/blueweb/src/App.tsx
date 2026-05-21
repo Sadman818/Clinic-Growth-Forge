@@ -6,6 +6,7 @@ import NotFound from "@/pages/not-found";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Chatbot } from "@/components/Chatbot";
+import { LeadPopup } from "@/components/LeadPopup";
 import Home from "@/pages/Home";
 import Services from "@/pages/Services";
 import Process from "@/pages/Process";
@@ -20,6 +21,10 @@ import ROICalculator from "@/pages/ROICalculator";
 import CaseStudy from "@/pages/CaseStudy";
 import PackageRecommender from "@/pages/PackageRecommender";
 import Diagnostic from "@/pages/Diagnostic";
+import IndustriesHub from "@/pages/industries/IndustriesHub";
+import MedSpa from "@/pages/industries/MedSpa";
+import Dental from "@/pages/industries/Dental";
+import SkinClinic from "@/pages/industries/SkinClinic";
 import { AdminLayout } from "@/admin/AdminLayout";
 import AdminDashboard from "@/admin/pages/AdminDashboard";
 import AdminPricing from "@/admin/pages/AdminPricing";
@@ -37,6 +42,7 @@ function Layout({ children }: { children: React.ReactNode }) {
       <main>{children}</main>
       <Footer />
       <Chatbot />
+      <LeadPopup />
     </div>
   );
 }
@@ -66,6 +72,10 @@ function Router() {
       <Route path="/case-study/femmederma" component={() => <Layout><CaseStudy /></Layout>} />
       <Route path="/package-recommender" component={() => <Layout><PackageRecommender /></Layout>} />
       <Route path="/diagnostic" component={() => <Layout><Diagnostic /></Layout>} />
+      <Route path="/industries" component={() => <Layout><IndustriesHub /></Layout>} />
+      <Route path="/industries/med-spa" component={() => <Layout><MedSpa /></Layout>} />
+      <Route path="/industries/dental" component={() => <Layout><Dental /></Layout>} />
+      <Route path="/industries/skin-clinic" component={() => <Layout><SkinClinic /></Layout>} />
 
       <Route path="/admin" component={() => <AdminRoute component={AdminDashboard} />} />
       <Route path="/admin/leads" component={() => <AdminRoute component={AdminLeads} />} />
